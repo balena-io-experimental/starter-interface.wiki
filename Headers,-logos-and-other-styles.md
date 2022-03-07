@@ -1,0 +1,1 @@
+The header, logos and some other styles (such as button styles) can be edited from this [central location](https://github.com/maggie0002/balena-device-ui/blob/main/ui/src/components/styles/qStyles.ts) and will apply across the app (including the captive portal).
