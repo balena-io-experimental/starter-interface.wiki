@@ -27,4 +27,4 @@ const internetStatus = system
   }) // Returns true for connected, false for not connected.
 ```
 
-After calling the above endpoint, you can use `internetConnectivity.status` to fetch the new status and anything relying on that status will be updated accordingly. 
+After calling the above endpoint, you can use `internetConnectivity.status` from the first example to get the new status. Anything relying on the `internetConnectivity.status` status will be updated accordingly (see [Vue docs](https://vuejs.org/api/reactivity-core.html#reactive) for more info on reactivity. 
