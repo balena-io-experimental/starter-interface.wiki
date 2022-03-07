@@ -1,0 +1,1 @@
+A captive portal is built in. When connecting to a device running the UI via it's own broadcast Wi-Fi hotspot, your device will show the captive portal page. You can change the content displayed by editing the content [here](https://github.com/maggie0002/balena-device-ui/blob/main/ui/src/components/layouts/CaptivePortal.vue). 
