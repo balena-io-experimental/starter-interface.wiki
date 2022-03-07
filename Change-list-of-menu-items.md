@@ -1,0 +1,1 @@
+Changes to the menu items can be made [here](https://github.com/maggie0002/balena-device-ui/tree/main/ui/src/components/styles/menuList.ts).
