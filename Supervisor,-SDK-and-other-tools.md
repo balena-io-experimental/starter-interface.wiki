@@ -1,4 +1,4 @@
-Accessing Supervisor and the SDK
+## Accessing Supervisor and the SDK
 
 A number of endpoints are already included for communicating with the [SDK](https://github.com/maggie0002/balena-device-ui/blob/main/ui/src/api/SdkRequests.ts) and [Supervisor](https://github.com/maggie0002/balena-device-ui/blob/main/ui/src/api/SupervisorRequests.ts). Here is an example of using the `ping` endpoint on the Balena Supervisor:
 
@@ -11,6 +11,8 @@ async function ping() {
   }
 }
 ```
+
+## Accessing system info
 
 There is also the ability to get local system information provided by the [SystemInfo package](https://systeminformation.io). This example gets CPU information and is provided in JSON format:
 
