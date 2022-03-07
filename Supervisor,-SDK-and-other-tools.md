@@ -27,4 +27,4 @@ expressApi
   })
 ```
 
-A list of the available calls and the code to pass to use them is available [here](https://github.com/maggie0002/balena-device-ui/blob/7baaadb3d5a43be5ad341bf59c798f5dbafa3307/ui/src/components/tools/SystemInfo.vue#L36).
+A list of the available calls and the code to pass to use them (i.e. in the example above we used `c` for cpu) is available [here](https://github.com/maggie0002/balena-device-ui/blob/7baaadb3d5a43be5ad341bf59c798f5dbafa3307/ui/src/components/tools/SystemInfo.vue#L36).
