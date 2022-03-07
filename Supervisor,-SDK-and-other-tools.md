@@ -12,7 +12,7 @@ async function ping() {
 }
 ```
 
-## Accessing system info
+## Accessing System Info
 
 There is also the ability to get local system information provided by the [SystemInfo package](https://systeminformation.io). This example gets CPU information and is provided in JSON format:
 
