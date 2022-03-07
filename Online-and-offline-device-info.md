@@ -1,0 +1,1 @@
+By default, the UI will check for internet status and if it is available, will show device info fetched from the SDK, and if it is unavailable it will show device info fetched locally via the Supervisor. You can change this behaviour [here](https://github.com/maggie0002/balena-device-ui/blob/7baaadb3d5a43be5ad341bf59c798f5dbafa3307/ui/src/pages/Home.vue#L3-L8). 
