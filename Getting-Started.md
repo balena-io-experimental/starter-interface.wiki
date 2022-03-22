@@ -4,7 +4,7 @@ More info to come shortly...
 
 There are two primary was to develop the platform. 
 
-First, the UI and ExpressJS backend have their own development environment. Navigate in to the `ui` or `expressjs` folders accordingly and run `yarn dev` to start each environment. For the UI, a window will open with the running UI. Remember, this will not be on the device so you will get a number of errors as it cannot communicate with the Supervisor or device hardware. But it is useful for most UI changes to a large number of the components. 
+First, the UI and ExpressJS backend have their own development environment. Navigate in to the `ui` or `expressjs` folders accordingly and run `yarn dev` to start each environment. For the UI, a window will open with the running UI. Remember, this will not be on the device so you will get a number of errors as it cannot communicate with the Supervisor or device hardware. But it is useful for UI changes to a large number of the components. 
 
 Second, you can develop on the device with hot reload, perfect for when your app interacts with the hardware:
 
