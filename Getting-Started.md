@@ -13,7 +13,7 @@ Second, you can develop on the device with hot reload, perfect for when your app
 * Check the console of the device after the NFS container starts. You may need to run a modprobe on the host of the device, but the messages from the container will prompt you accordingly.
 * Mount the folder on your local system. (If using a Mac, something like: 
 ```
-mount_nfs balena.local:/nfs /directory/where/you/want/it/locally
+mount_nfs balena.local:/nfs /local/folder
 ```
 * Open the UI from the device (visit `balena.local`)
 * Open the new mounted folder on the Mac in Visual Studio Code or your editor of choice. Edit a file and watch the hot reload magic happening in the browser. Game changer for developing components that rely on WiFi, Supervisor, Balena SDK, peripherals like sensors etc. etc.
