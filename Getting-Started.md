@@ -15,5 +15,5 @@ Second, you can develop on the device with hot reload, perfect for when your app
 ```
 mount_nfs balena.local:/nfs /local/folder
 ```
-* Open the UI from the device (visit `balena.local`)
+* Open the UI (visit `balena.local`)
 * Open the new mounted folder on the Mac in Visual Studio Code or your editor of choice. Edit a file and watch the hot reload magic happening in the browser. Game changer for developing components that rely on WiFi, Supervisor, Balena SDK, peripherals like sensors etc. etc.
